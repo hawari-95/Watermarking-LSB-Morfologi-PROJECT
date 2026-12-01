@@ -1,0 +1,16 @@
+{
+  "host_shape": [
+    1280,
+    720,
+    3
+  ],
+  "wm_shape": [
+    96,
+    96
+  ],
+  "n_lsb": 2,
+  "host_hash": "24f046b33d2454da65dc9ffc46804bf593876ada28290f016d0e9ecdf6f602a8",
+  "stego_hash": "1e26d56c3c5cf90797e515ade5638b4c6c71f964f937786de9d7b9699a1f23fe",
+  "wm_hash": "98871a75c55bc7278d8e6dad602d22e8ff555c289499763c70a35117c9e34c86",
+  "timestamp": "2026-12-01T22:33:40.595110"
+}

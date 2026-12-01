@@ -1,0 +1,28 @@
+{
+  "host_image": "zohShia.jpg",
+  "host_size": "512×512",
+  "watermark_size": "96×96",
+  "n_lsb": 1,
+  "secret_key": 20260511,
+  "psnr_dB": 70.44,
+  "ssim": 1.0,
+  "mse": 0.0059,
+  "ber_png": 0.0,
+  "nc_png": 0.9999999999999274,
+  "host_sha256": "8c320fb161d5c3058be515d34796b3a4b47ef50ce4f00740ac71848199508002",
+  "stego_sha256": "bea6a22d7a826c3a8db82b46beb29f9418383bdd2da8475f4519151a91fa96de",
+  "wm_sha256": "6d16c4d58efb962d57f11c2a0687f1077e9717d0df1d7fc8f06ed0045ca2a1c1",
+  "attack_results": {
+    "JPEG q90": {
+      "BER": 0.5029296875,
+      "NC": 0.2638908024791969
+    },
+    "JPEG q75": {
+      "BER": 0.5057508680555556,
+      "NC": 0.2593993723921734
+    },
+    "JPEG q50": {
+      "BER": 0.5015190972222222,
+      "NC": 0.2737545382107032
+    },
+    

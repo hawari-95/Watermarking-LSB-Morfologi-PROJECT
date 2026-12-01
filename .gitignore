@@ -1,0 +1,28 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# File sementara & dokumen sisa di folder output
+output/temp_*
+output/sample_*
+output/document_*
+output/watermarked_document*
+output/*.docx
+output/*.pdf
+output/*watermark_metadata.json
+!output/watermark_metadata.json
+output/watermark_reference.npy
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
